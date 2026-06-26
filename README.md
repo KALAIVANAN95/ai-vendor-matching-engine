@@ -7,20 +7,20 @@
 - Express.js
 
 ## Features
-- AI-inspired Vendor Matching
+- AI Vendor Matching
 - Responsive UI
 - Admin Dashboard
-- REST APIs
-- Form Validation
-- Loading State
+- REST API
 - Vendor Recommendation
 
-## Run Project
+## Run Frontend
 
-### Frontend
+cd client
 npm install
 npm run dev
 
-### Backend
+## Run Backend
+
+cd server
 npm install
 npm start
